@@ -5,16 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>航空券くらべ</title>
 <meta name="description" content="海外航空券の運賃を総額で比べる">
-<meta name="theme-color" content="#dfe9f2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0b1828" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#c3eaff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12394c" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-title" content="航空券くらべ">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/icon-180.png">
 <link rel="icon" href="/icon-192.png">
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-<main id="main" tabindex="-1"></main>
+<div id="stage"><main id="main" tabindex="-1"></main></div>
+<div id="sbar" class="top"></div>
 <nav id="tabs" aria-label="画面の切り替え" hidden></nav>
 <dialog id="sheet" aria-labelledby="sheet-title"></dialog>
 <div id="toast" role="status" aria-live="polite"></div>
