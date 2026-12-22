@@ -1,0 +1,12 @@
+{
+  "name": "flight-compare",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.19" },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "test": "node --test test/*.test.js",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": { "wrangler": "4.177.0" }
+}

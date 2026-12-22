@@ -1,0 +1,9 @@
+{
+ "search_metadata": {
+  "google_flights_url": "https://www.google.com/travel/flights"
+ },
+ "search_information": {
+  "flights_results_state": "Fully empty"
+ },
+ "error": "Google Flights Calendar hasn't returned any results for this query."
+}

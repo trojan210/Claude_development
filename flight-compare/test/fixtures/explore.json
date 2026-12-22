@@ -1,0 +1,1466 @@
+{
+ "search_metadata": {
+  "google_flights_url": "https://www.google.com/travel/flights"
+ },
+ "destinations": [
+  {
+   "destination_id": "/m/03h64",
+   "name": "香港",
+   "country": "香港",
+   "gps_coordinates": {
+    "latitude": 22.3193039,
+    "longitude": 114.1693611
+   },
+   "destination_airport": {
+    "code": "HKG"
+   },
+   "start_date": "2027-03-08",
+   "end_date": "2027-03-14",
+   "flight_price": 38536,
+   "flight_duration": 315,
+   "number_of_stops": 0,
+   "airline": "ジェットスター、香港エクスプレス航空",
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/06t2t",
+   "name": "シンガポール",
+   "country": "シンガポール",
+   "gps_coordinates": {
+    "latitude": 1.352083,
+    "longitude": 103.819836
+   },
+   "destination_airport": {
+    "code": "SIN"
+   },
+   "start_date": "2027-03-05",
+   "end_date": "2027-03-14",
+   "flight_price": 61160,
+   "flight_duration": 445,
+   "number_of_stops": 0,
+   "airline": "スクート",
+   "airline_code": "TR"
+  },
+  {
+   "destination_id": "/m/0fn2g",
+   "name": "バンコク",
+   "country": "タイ",
+   "gps_coordinates": {
+    "latitude": 13.7563309,
+    "longitude": 100.5017651
+   },
+   "destination_airport": {
+    "code": "BKK"
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-09",
+   "flight_price": 72080,
+   "flight_duration": 765,
+   "number_of_stops": 1,
+   "airline": "中国南方航空",
+   "airline_code": "CZ"
+  },
+  {
+   "destination_id": "/m/01f08r",
+   "name": "ドバイ",
+   "country": "アラブ首長国連邦",
+   "gps_coordinates": {
+    "latitude": 25.2048493,
+    "longitude": 55.2707828
+   },
+   "start_date": "2027-03-18",
+   "end_date": "2027-03-25",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/0fnff",
+   "name": "ハノイ",
+   "country": "ベトナム",
+   "gps_coordinates": {
+    "latitude": 21.0277644,
+    "longitude": 105.8341598
+   },
+   "start_date": "2027-03-28",
+   "end_date": "2027-04-06",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/0hsqf",
+   "name": "ソウル",
+   "country": "韓国",
+   "gps_coordinates": {
+    "latitude": 37.550263,
+    "longitude": 126.9970831
+   },
+   "destination_airport": {
+    "code": "ICN"
+   },
+   "start_date": "2027-03-11",
+   "end_date": "2027-03-17",
+   "flight_price": 42231,
+   "flight_duration": 160,
+   "number_of_stops": 0,
+   "airline": "ZIPAIR Tokyo",
+   "airline_code": "ZG"
+  },
+  {
+   "destination_id": "/m/04vmp",
+   "name": "ムンバイ",
+   "country": "インド",
+   "gps_coordinates": {
+    "latitude": 18.9582347,
+    "longitude": 72.8319514
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/016722",
+   "name": "ジャイプル",
+   "country": "インド",
+   "gps_coordinates": {
+    "latitude": 26.9124336,
+    "longitude": 75.7872709
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07"
+  },
+  {
+   "destination_id": "/m/0hn4h",
+   "name": "ホーチミン",
+   "country": "ベトナム",
+   "gps_coordinates": {
+    "latitude": 10.8230989,
+    "longitude": 106.6296638
+   },
+   "destination_airport": {
+    "code": "SGN"
+   },
+   "start_date": "2027-03-18",
+   "end_date": "2027-03-24",
+   "flight_price": 68585,
+   "flight_duration": 715,
+   "number_of_stops": 1,
+   "airline": "タイ・エアアジア、タイ・エアアジアX",
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/049d1",
+   "name": "クアラ・ルンプル",
+   "country": "マレーシア",
+   "gps_coordinates": {
+    "latitude": 3.1319197,
+    "longitude": 101.6840589
+   },
+   "destination_airport": {
+    "code": "KUL"
+   },
+   "start_date": "2027-03-06",
+   "end_date": "2027-03-14",
+   "flight_price": 54532,
+   "flight_duration": 625,
+   "number_of_stops": 1,
+   "airline": "エアアジア、スクート、タイ・エアアジアX",
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/0dlv0",
+   "name": "ニューデリー",
+   "country": "インド",
+   "gps_coordinates": {
+    "latitude": 28.6139298,
+    "longitude": 77.2088282
+   },
+   "start_date": "2027-03-08",
+   "end_date": "2027-03-17",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/01hr58",
+   "name": "チェンマイ",
+   "country": "タイ",
+   "gps_coordinates": {
+    "latitude": 18.7883439,
+    "longitude": 98.9853008
+   },
+   "destination_airport": {
+    "code": "CNX"
+   },
+   "start_date": "2027-03-08",
+   "end_date": "2027-03-14",
+   "flight_price": 65135,
+   "flight_duration": 705,
+   "number_of_stops": 1,
+   "airline": "タイ・エアアジア、タイ・エアアジアX",
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/0dqyw",
+   "name": "大阪市",
+   "country": "日本",
+   "gps_coordinates": {
+    "latitude": 34.6952474,
+    "longitude": 135.5012079
+   },
+   "destination_airport": {
+    "code": "KIX"
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-09",
+   "flight_price": 11640,
+   "flight_duration": 105,
+   "number_of_stops": 0,
+   "airline": "ジェットスター",
+   "airline_code": "GK"
+  },
+  {
+   "destination_id": "/m/01c1nm",
+   "name": "ゴア",
+   "country": "インド",
+   "gps_coordinates": {
+    "latitude": 15.2993265,
+    "longitude": 74.123996
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07"
+  },
+  {
+   "destination_id": "/m/01914",
+   "name": "北京",
+   "country": "中国",
+   "gps_coordinates": {
+    "latitude": 39.904211,
+    "longitude": 116.407395
+   },
+   "destination_airport": {
+    "code": "PEK"
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07",
+   "flight_price": 70690,
+   "flight_duration": 270,
+   "number_of_stops": 0,
+   "airline": "スプリング・ジャパン",
+   "airline_code": "IJ"
+  },
+  {
+   "destination_id": "/m/06wjf",
+   "name": "上海",
+   "country": "中国",
+   "gps_coordinates": {
+    "latitude": 31.230416,
+    "longitude": 121.473701
+   },
+   "destination_airport": {
+    "code": "PVG"
+   },
+   "start_date": "2027-03-08",
+   "end_date": "2027-03-15",
+   "flight_price": 51480,
+   "flight_duration": 230,
+   "number_of_stops": 0,
+   "airline": "ジェットスター",
+   "airline_code": "GK"
+  },
+  {
+   "destination_id": "/m/0f_r1_",
+   "name": "テーサバーンナコーン・プーケット",
+   "country": "タイ",
+   "gps_coordinates": {
+    "latitude": 7.8804479,
+    "longitude": 98.3922504
+   },
+   "destination_airport": {
+    "code": "HKT"
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-09",
+   "flight_price": 69200,
+   "flight_duration": 750,
+   "number_of_stops": 1,
+   "airline": "スクート",
+   "airline_code": "TR"
+  },
+  {
+   "destination_id": "/m/09c17",
+   "name": "ベンガルール",
+   "country": "インド",
+   "gps_coordinates": {
+    "latitude": 12.9628957,
+    "longitude": 77.57754
+   },
+   "start_date": "2027-03-05",
+   "end_date": "2027-03-13",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/0gxj",
+   "name": "アブダビ",
+   "country": "アラブ首長国連邦",
+   "gps_coordinates": {
+    "latitude": 24.453884,
+    "longitude": 54.3773438
+   },
+   "start_date": "2027-03-04",
+   "end_date": "2027-03-11",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/01j922",
+   "name": "ワーラーナシー",
+   "country": "インド",
+   "gps_coordinates": {
+    "latitude": 25.3176452,
+    "longitude": 82.9739144
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07"
+  },
+  {
+   "destination_id": "/m/0b_kfy",
+   "name": "ウダイプル",
+   "country": "インド",
+   "gps_coordinates": {
+    "latitude": 24.585445,
+    "longitude": 73.712479
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07"
+  },
+  {
+   "destination_id": "/m/033csv",
+   "name": "サムイ島",
+   "country": "タイ",
+   "gps_coordinates": {
+    "latitude": 9.5120168,
+    "longitude": 100.0135929
+   },
+   "start_date": "2027-03-06",
+   "end_date": "2027-03-15",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/0c8tk",
+   "name": "チェンナイ",
+   "country": "インド",
+   "gps_coordinates": {
+    "latitude": 13.0570568,
+    "longitude": 80.2098219
+   },
+   "start_date": "2027-03-18",
+   "end_date": "2027-03-27",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/01zxx9",
+   "name": "アーグラ",
+   "country": "インド",
+   "gps_coordinates": {
+    "latitude": 27.1766701,
+    "longitude": 78.0080745
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/0161c",
+   "name": "バーレーン",
+   "country": "バーレーン",
+   "gps_coordinates": {
+    "latitude": 26.0667,
+    "longitude": 50.5577
+   },
+   "start_date": "2027-03-22",
+   "end_date": "2027-03-31",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/0cvw9",
+   "name": "コルカタ",
+   "country": "インド",
+   "gps_coordinates": {
+    "latitude": 22.5743545,
+    "longitude": 88.3628734
+   },
+   "start_date": "2027-03-05",
+   "end_date": "2027-03-11",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/0ftkx",
+   "name": "台北市",
+   "country": "台湾",
+   "gps_coordinates": {
+    "latitude": 25.0329636,
+    "longitude": 121.5654268
+   },
+   "destination_airport": {
+    "code": "TPE"
+   },
+   "start_date": "2027-03-25",
+   "end_date": "2027-03-31",
+   "flight_price": 41020,
+   "flight_duration": 250,
+   "number_of_stops": 0,
+   "airline": "スクート",
+   "airline_code": "TR"
+  },
+  {
+   "destination_id": "/m/0fl2s",
+   "name": "コチ",
+   "country": "インド",
+   "gps_coordinates": {
+    "latitude": 9.9312328,
+    "longitude": 76.2673041
+   },
+   "start_date": "2027-03-05",
+   "end_date": "2027-03-11",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/04cx5",
+   "name": "カトマンズ",
+   "country": "ネパール",
+   "gps_coordinates": {
+    "latitude": 27.7103145,
+    "longitude": 85.3221634
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-09",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/0195pd",
+   "name": "シティ・オブ・マニラ",
+   "country": "フィリピン",
+   "gps_coordinates": {
+    "latitude": 14.5995133,
+    "longitude": 120.984234
+   },
+   "destination_airport": {
+    "code": "MNL"
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-09",
+   "flight_price": 41718,
+   "flight_duration": 330,
+   "number_of_stops": 0,
+   "airline": "ジェットスター",
+   "airline_code": "GK"
+  },
+  {
+   "destination_id": "/m/04thp",
+   "name": "マカオ",
+   "country": "マカオ",
+   "gps_coordinates": {
+    "latitude": 22.198745,
+    "longitude": 113.543873
+   },
+   "destination_airport": {
+    "code": "MFM"
+   },
+   "start_date": "2027-03-04",
+   "end_date": "2027-03-11",
+   "flight_price": 71445,
+   "flight_duration": 1260,
+   "number_of_stops": 1,
+   "airline": "トリニティ航空",
+   "airline_code": "TW"
+  },
+  {
+   "destination_id": "/m/09c6w",
+   "name": "ハイデラバード",
+   "country": "インド",
+   "gps_coordinates": {
+    "latitude": 17.406498,
+    "longitude": 78.4772439
+   },
+   "start_date": "2027-03-28",
+   "end_date": "2027-04-05",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/026yqf",
+   "name": "ダナン",
+   "country": "ベトナム",
+   "gps_coordinates": {
+    "latitude": 16.0544563,
+    "longitude": 108.0717219
+   },
+   "destination_airport": {
+    "code": "DAD"
+   },
+   "start_date": "2027-03-29",
+   "end_date": "2027-04-07",
+   "flight_price": 69475,
+   "flight_duration": 625,
+   "number_of_stops": 1,
+   "airline": "タイ・エアアジア、香港エクスプレス航空、タイ・エアアジアX",
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/03wk0f",
+   "name": "ジョードプル",
+   "country": "インド",
+   "gps_coordinates": {
+    "latitude": 26.2389469,
+    "longitude": 73.0243094
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07"
+  },
+  {
+   "destination_id": "/m/0ggdlz",
+   "name": "シエムリアップ",
+   "country": "カンボジア",
+   "gps_coordinates": {
+    "latitude": 13.3632533,
+    "longitude": 103.856403
+   },
+   "destination_airport": {
+    "code": "SAI"
+   },
+   "start_date": "2027-03-18",
+   "end_date": "2027-03-27",
+   "flight_price": 75428,
+   "flight_duration": 875,
+   "number_of_stops": 1,
+   "airline": "タイ・エアアジア、タイ・エアアジアX",
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/0dlwj",
+   "name": "プノンペン",
+   "country": "カンボジア",
+   "gps_coordinates": {
+    "latitude": 11.5563738,
+    "longitude": 104.9282099
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-08"
+  },
+  {
+   "destination_id": "/m/0g3cw",
+   "name": "広島市",
+   "country": "日本",
+   "gps_coordinates": {
+    "latitude": 34.3852894,
+    "longitude": 132.4553055
+   },
+   "destination_airport": {
+    "code": "HIJ"
+   },
+   "start_date": "2027-03-04",
+   "end_date": "2027-03-10",
+   "flight_price": 24390,
+   "flight_duration": 85,
+   "number_of_stops": 0,
+   "airline": "ANA",
+   "airline_code": "NH"
+  },
+  {
+   "destination_id": "/m/0fn7r",
+   "name": "コロンボ",
+   "country": "スリランカ",
+   "gps_coordinates": {
+    "latitude": 6.9270786,
+    "longitude": 79.861243
+   },
+   "start_date": "2027-03-08",
+   "end_date": "2027-03-16",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/01d88c",
+   "name": "アフマダーバード",
+   "country": "インド",
+   "gps_coordinates": {
+    "latitude": 23.0225237,
+    "longitude": 72.5712864
+   },
+   "start_date": "2027-03-28",
+   "end_date": "2027-04-04",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/05mpn7",
+   "name": "フーコック島",
+   "country": "ベトナム",
+   "gps_coordinates": {
+    "latitude": 10.289879,
+    "longitude": 103.98402
+   },
+   "destination_airport": {
+    "code": "PQC"
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-10",
+   "flight_price": 68690,
+   "flight_duration": 810,
+   "number_of_stops": 1,
+   "airline": "香港エクスプレス航空",
+   "airline_code": "UO"
+  },
+  {
+   "destination_id": "/m/047kx_",
+   "name": "ジャイサルメール",
+   "country": "インド",
+   "gps_coordinates": {
+    "latitude": 26.9089797,
+    "longitude": 70.9146397
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07"
+  },
+  {
+   "destination_id": "/m/07779w",
+   "name": "ポンディシェリー",
+   "country": "インド",
+   "gps_coordinates": {
+    "latitude": 11.9415915,
+    "longitude": 79.8083133
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/0f2yw",
+   "name": "ドーハ",
+   "country": "カタール",
+   "gps_coordinates": {
+    "latitude": 25.2854473,
+    "longitude": 51.5310398
+   }
+  },
+  {
+   "destination_id": "/m/034_qm",
+   "name": "パッタヤー",
+   "country": "タイ",
+   "gps_coordinates": {
+    "latitude": 12.923594,
+    "longitude": 100.8824376
+   }
+  },
+  {
+   "destination_id": "/m/0gp5l6",
+   "name": "札幌市",
+   "country": "日本",
+   "gps_coordinates": {
+    "latitude": 43.0617713,
+    "longitude": 141.3544506
+   },
+   "destination_airport": {
+    "code": "CTS"
+   },
+   "start_date": "2027-03-04",
+   "end_date": "2027-03-10",
+   "flight_price": 12800,
+   "flight_duration": 100,
+   "number_of_stops": 0,
+   "airline": "ジェットスター",
+   "airline_code": "GK"
+  },
+  {
+   "destination_id": "/m/0gqkd",
+   "name": "福岡市",
+   "country": "日本",
+   "gps_coordinates": {
+    "latitude": 33.5901838,
+    "longitude": 130.4016888
+   }
+  },
+  {
+   "destination_id": "/m/0j603",
+   "name": "マイスル",
+   "country": "インド",
+   "gps_coordinates": {
+    "latitude": 12.2958104,
+    "longitude": 76.6393805
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/016v46",
+   "name": "成都市",
+   "country": "中国",
+   "gps_coordinates": {
+    "latitude": 30.5722599,
+    "longitude": 104.0665099
+   },
+   "start_date": "2027-03-07",
+   "end_date": "2027-03-15",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/0kzd9",
+   "name": "西安市",
+   "country": "中国",
+   "gps_coordinates": {
+    "latitude": 34.2658138,
+    "longitude": 108.9540936
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-08",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/01p_ly",
+   "name": "セブ・シティ",
+   "country": "フィリピン",
+   "gps_coordinates": {
+    "latitude": 10.2926115,
+    "longitude": 123.9021934
+   },
+   "destination_airport": {
+    "code": "CEB"
+   },
+   "start_date": "2027-03-04",
+   "end_date": "2027-03-10",
+   "flight_price": 54918,
+   "flight_duration": 340,
+   "number_of_stops": 1,
+   "airline": "セブパシフィック航空",
+   "airline_code": "5J"
+  },
+  {
+   "destination_id": "/m/02hv5k",
+   "name": "エル・ニド",
+   "country": "フィリピン",
+   "gps_coordinates": {
+    "latitude": 11.1989164,
+    "longitude": 119.4231658
+   },
+   "start_date": "2027-03-07",
+   "end_date": "2027-03-14",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/019fbp",
+   "name": "マドゥライ",
+   "country": "インド",
+   "gps_coordinates": {
+    "latitude": 9.9252007,
+    "longitude": 78.1197754
+   }
+  },
+  {
+   "destination_id": "/m/0fk98",
+   "name": "ティルバナンタプーラム",
+   "country": "インド",
+   "gps_coordinates": {
+    "latitude": 8.5241391,
+    "longitude": 76.9366376
+   }
+  },
+  {
+   "destination_id": "/m/0151s1",
+   "name": "アルマトゥイ",
+   "country": "カザフスタン",
+   "gps_coordinates": {
+    "latitude": 43.2379761,
+    "longitude": 76.8828618
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/0fsmy",
+   "name": "タシケント",
+   "country": "ウズベキスタン",
+   "gps_coordinates": {
+    "latitude": 41.2982211,
+    "longitude": 69.2385223
+   },
+   "start_date": "2027-03-05",
+   "end_date": "2027-03-11",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/014vm4",
+   "name": "杭州市",
+   "country": "中国",
+   "gps_coordinates": {
+    "latitude": 30.2741499,
+    "longitude": 120.15515
+   }
+  },
+  {
+   "destination_id": "/m/034tl",
+   "name": "グアム",
+   "country": "グアム",
+   "gps_coordinates": {
+    "latitude": 13.3823791,
+    "longitude": 144.6972774
+   },
+   "destination_airport": {
+    "code": "GUM"
+   },
+   "start_date": "2027-03-07",
+   "end_date": "2027-03-16",
+   "flight_price": 72896,
+   "flight_duration": 980,
+   "number_of_stops": 1,
+   "airline": "ジンエアー",
+   "airline_code": "LJ"
+  },
+  {
+   "destination_id": "/m/03fxfy",
+   "name": "ゴウハティ",
+   "country": "インド",
+   "gps_coordinates": {
+    "latitude": 26.1157917,
+    "longitude": 91.7085933
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07"
+  },
+  {
+   "destination_id": "/m/0dl3g",
+   "name": "サマルカンド",
+   "country": "ウズベキスタン",
+   "gps_coordinates": {
+    "latitude": 39.6507963,
+    "longitude": 66.9653502
+   }
+  },
+  {
+   "destination_id": "/m/017236",
+   "name": "重慶市",
+   "country": "中国",
+   "gps_coordinates": {
+    "latitude": 29.5656843,
+    "longitude": 106.5511838
+   }
+  },
+  {
+   "destination_id": "/m/01_g7f",
+   "name": "コタキナバル",
+   "country": "マレーシア",
+   "gps_coordinates": {
+    "latitude": 5.9581043,
+    "longitude": 116.0672657
+   }
+  },
+  {
+   "destination_id": "/m/0ftlx",
+   "name": "テヘラン",
+   "country": "イラン",
+   "gps_coordinates": {
+    "latitude": 35.7218583,
+    "longitude": 51.3346954
+   },
+   "start_date": "2027-03-29",
+   "end_date": "2027-04-07",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/04bnx",
+   "name": "高雄市",
+   "country": "台湾",
+   "gps_coordinates": {
+    "latitude": 22.6272784,
+    "longitude": 120.3014353
+   }
+  },
+  {
+   "destination_id": "/m/0hqkg",
+   "name": "ウランバートル",
+   "country": "モンゴル",
+   "gps_coordinates": {
+    "latitude": 47.9220509,
+    "longitude": 106.9155007
+   },
+   "destination_airport": {
+    "code": "UBN"
+   },
+   "start_date": "2027-03-28",
+   "end_date": "2027-04-04",
+   "flight_price": 77700,
+   "flight_duration": 325,
+   "number_of_stops": 0,
+   "airline": "MIAT モンゴル航空",
+   "airline_code": "OM"
+  },
+  {
+   "destination_id": "/m/0123gq",
+   "name": "ハルビン",
+   "country": "中国",
+   "gps_coordinates": {
+    "latitude": 45.7567307,
+    "longitude": 126.6424173
+   },
+   "destination_airport": {
+    "code": "HRB"
+   },
+   "start_date": "2027-03-04",
+   "end_date": "2027-03-10",
+   "flight_price": 64336,
+   "flight_duration": 235,
+   "number_of_stops": 1,
+   "airline": "キャセイパシフィック航空、スプリング・ジャパン",
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/01jmlw",
+   "name": "城関区",
+   "country": "中国",
+   "gps_coordinates": {
+    "latitude": 29.6526199,
+    "longitude": 91.13775
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/01d0xr",
+   "name": "函館市",
+   "country": "日本",
+   "gps_coordinates": {
+    "latitude": 41.7686961,
+    "longitude": 140.7290599
+   },
+   "destination_airport": {
+    "code": "HKD"
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-10",
+   "flight_price": 12300,
+   "flight_duration": 95,
+   "number_of_stops": 0,
+   "airline": "スプリング・ジャパン",
+   "airline_code": "IJ"
+  },
+  {
+   "destination_id": "/m/0gqhy",
+   "name": "青森市",
+   "country": "日本",
+   "gps_coordinates": {
+    "latitude": 40.8222197,
+    "longitude": 140.7473524
+   }
+  },
+  {
+   "destination_id": "/m/02fq4k",
+   "name": "麗江市",
+   "country": "中国",
+   "gps_coordinates": {
+    "latitude": 26.8564799,
+    "longitude": 100.2270999
+   }
+  },
+  {
+   "destination_id": "/m/01gk3x",
+   "name": "イスファハーン",
+   "country": "イラン",
+   "gps_coordinates": {
+    "latitude": 32.6538966,
+    "longitude": 51.6659656
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/02fgvz",
+   "name": "ダンマーム",
+   "country": "サウジアラビア",
+   "gps_coordinates": {
+    "latitude": 26.4206828,
+    "longitude": 50.0887943
+   }
+  },
+  {
+   "destination_id": "/m/09wc5",
+   "name": "シーラーズ",
+   "country": "イラン",
+   "gps_coordinates": {
+    "latitude": 29.5926119,
+    "longitude": 52.5835646
+   },
+   "start_date": "2027-03-25",
+   "end_date": "2027-03-31",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/0fmsx",
+   "name": "アシガバート",
+   "country": "トルクメニスタン",
+   "gps_coordinates": {
+    "latitude": 37.9600766,
+    "longitude": 58.3260629
+   }
+  },
+  {
+   "destination_id": "/m/01wf54",
+   "name": "旭川市",
+   "country": "日本",
+   "gps_coordinates": {
+    "latitude": 43.7708833,
+    "longitude": 142.3650083
+   },
+   "destination_airport": {
+    "code": "AKJ"
+   },
+   "start_date": "2027-03-04",
+   "end_date": "2027-03-10",
+   "flight_price": 13460,
+   "flight_duration": 110,
+   "number_of_stops": 0,
+   "airline": "ジェットスター",
+   "airline_code": "GK"
+  },
+  {
+   "destination_id": "/m/01l3k6",
+   "name": "大連市",
+   "country": "中国",
+   "gps_coordinates": {
+    "latitude": 38.9139899,
+    "longitude": 121.6147
+   }
+  },
+  {
+   "destination_id": "/m/01c8t6",
+   "name": "ウルムチ",
+   "country": "中国",
+   "gps_coordinates": {
+    "latitude": 43.8266299,
+    "longitude": 87.61688
+   },
+   "start_date": "2027-03-04",
+   "end_date": "2027-03-10",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/0fp2v",
+   "name": "イルクーツク",
+   "country": "ロシア",
+   "gps_coordinates": {
+    "latitude": 52.2854834,
+    "longitude": 104.2890222
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/01d1hw",
+   "name": "敦煌市",
+   "country": "中国",
+   "gps_coordinates": {
+    "latitude": 40.1421899,
+    "longitude": 94.66197
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/04gv5c",
+   "name": "パダン",
+   "country": "インドネシア",
+   "gps_coordinates": {
+    "latitude": -0.948041,
+    "longitude": 100.3630901
+   },
+   "start_date": "2027-03-07",
+   "end_date": "2027-03-16",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/01wfgy",
+   "name": "釧路市",
+   "country": "日本",
+   "gps_coordinates": {
+    "latitude": 42.9849413,
+    "longitude": 144.381804
+   },
+   "destination_airport": {
+    "code": "KUH"
+   },
+   "start_date": "2027-03-08",
+   "end_date": "2027-03-17",
+   "flight_price": 19090,
+   "flight_duration": 95,
+   "number_of_stops": 0,
+   "airline": "AIR DO",
+   "airline_code": "HD"
+  },
+  {
+   "destination_id": "/m/02gppq",
+   "name": "大同市",
+   "country": "中国",
+   "gps_coordinates": {
+    "latitude": 40.0763699,
+    "longitude": 113.30001
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/02lb6x",
+   "name": "バリクパパン",
+   "country": "インドネシア",
+   "gps_coordinates": {
+    "latitude": -1.2379274,
+    "longitude": 116.8528526
+   },
+   "start_date": "2027-03-05",
+   "end_date": "2027-03-13",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/0jlsq",
+   "name": "サマラ",
+   "country": "ロシア",
+   "gps_coordinates": {
+    "latitude": 53.203772,
+    "longitude": 50.1606382
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07"
+  },
+  {
+   "destination_id": "/m/02bqz1",
+   "name": "トルファン地区",
+   "country": "中国",
+   "gps_coordinates": {
+    "latitude": 42.9512999,
+    "longitude": 89.1895399
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/01mvtw",
+   "name": "フフホト",
+   "country": "中国",
+   "gps_coordinates": {
+    "latitude": 40.8414899,
+    "longitude": 111.75199
+   }
+  },
+  {
+   "destination_id": "/m/01wfgj",
+   "name": "帯広市",
+   "country": "日本",
+   "gps_coordinates": {
+    "latitude": 42.9233354,
+    "longitude": 143.197199
+   }
+  },
+  {
+   "destination_id": "/m/0766pq",
+   "name": "フヴァンムラ環礁",
+   "country": "モルディブ",
+   "gps_coordinates": {
+    "latitude": -0.2983944,
+    "longitude": 73.4268608
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/0ftwy",
+   "name": "ウラン・ウデ",
+   "country": "ロシア",
+   "gps_coordinates": {
+    "latitude": 51.8335896,
+    "longitude": 107.5840434
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/01cfm5",
+   "name": "サイパン島",
+   "country": "北マリアナ諸島",
+   "gps_coordinates": {
+    "latitude": 15.1850483,
+    "longitude": 145.7467259
+   },
+   "start_date": "2027-03-07",
+   "end_date": "2027-03-13",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/0bhw0z",
+   "name": "張掖市",
+   "country": "中国",
+   "gps_coordinates": {
+    "latitude": 38.9259199,
+    "longitude": 100.44981
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/06rfnp",
+   "name": "ヌクス",
+   "country": "ウズベキスタン",
+   "gps_coordinates": {
+    "latitude": 42.461891,
+    "longitude": 59.6166312
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07"
+  },
+  {
+   "destination_id": "/m/029bfb",
+   "name": "ジャヤプラ",
+   "country": "インドネシア",
+   "gps_coordinates": {
+    "latitude": -2.5916025,
+    "longitude": 140.6689995
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/02fgkc",
+   "name": "オスケメン",
+   "country": "カザフスタン",
+   "gps_coordinates": {
+    "latitude": 49.9749295,
+    "longitude": 82.6017244
+   }
+  },
+  {
+   "destination_id": "/m/03wyr5",
+   "name": "アクトベ",
+   "country": "カザフスタン",
+   "gps_coordinates": {
+    "latitude": 50.2839339,
+    "longitude": 57.166978
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07"
+  },
+  {
+   "destination_id": "/m/0151sx",
+   "name": "アティラウ",
+   "country": "カザフスタン",
+   "gps_coordinates": {
+    "latitude": 47.0944959,
+    "longitude": 51.9238373
+   }
+  },
+  {
+   "destination_id": "/m/0g0xq5",
+   "name": "ソロン",
+   "country": "インドネシア",
+   "gps_coordinates": {
+    "latitude": -0.8761629,
+    "longitude": 131.255828
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/02dw02",
+   "name": "バルナウル",
+   "country": "ロシア",
+   "gps_coordinates": {
+    "latitude": 53.3497499,
+    "longitude": 83.7835737
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/05d8f8",
+   "name": "パブロダル",
+   "country": "カザフスタン",
+   "gps_coordinates": {
+    "latitude": 52.2873032,
+    "longitude": 76.9674023
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07"
+  },
+  {
+   "destination_id": "/m/05s4cp",
+   "name": "嘉峪関市",
+   "country": "中国",
+   "gps_coordinates": {
+    "latitude": 39.7713799,
+    "longitude": 98.28708
+   }
+  },
+  {
+   "destination_id": "/m/0gc8cf",
+   "name": "ベンクル",
+   "country": "インドネシア",
+   "gps_coordinates": {
+    "latitude": -3.7928451,
+    "longitude": 102.2607641
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/0fnhy",
+   "name": "コロール",
+   "country": "パラオ",
+   "gps_coordinates": {
+    "latitude": 7.3375646,
+    "longitude": 134.4889469
+   },
+   "start_date": "2027-03-04",
+   "end_date": "2027-03-11",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/02k6j2",
+   "name": "チタ",
+   "country": "ロシア",
+   "gps_coordinates": {
+    "latitude": 52.0515032,
+    "longitude": 113.4711906
+   }
+  },
+  {
+   "destination_id": "/m/01b547",
+   "name": "ヤップ",
+   "country": "ミクロネシア連邦",
+   "gps_coordinates": {
+    "latitude": 9.5556503,
+    "longitude": 138.1399232
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07"
+  },
+  {
+   "destination_id": "/m/01hk4g",
+   "name": "チューク",
+   "country": "ミクロネシア連邦",
+   "gps_coordinates": {
+    "latitude": 7.1344625,
+    "longitude": 151.5074133
+   },
+   "start_date": "2027-03-07",
+   "end_date": "2027-03-16",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/04vkzz",
+   "name": "ガン",
+   "country": "モルディブ",
+   "gps_coordinates": {
+    "latitude": -0.695953,
+    "longitude": 73.1556125
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07"
+  },
+  {
+   "destination_id": "/m/0zv5",
+   "name": "アバカン",
+   "country": "ロシア",
+   "gps_coordinates": {
+    "latitude": 53.7175644,
+    "longitude": 91.4293172
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/03cqpdj",
+   "name": "漠河県",
+   "country": "中国",
+   "gps_coordinates": {
+    "latitude": 52.9720899,
+    "longitude": 122.53864
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07"
+  },
+  {
+   "destination_id": "/m/05ctzs",
+   "name": "ロタ島",
+   "country": "北マリアナ諸島",
+   "gps_coordinates": {
+    "latitude": 14.1508752,
+    "longitude": 145.2148736
+   },
+   "start_date": "2027-03-07",
+   "end_date": "2027-03-13",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  },
+  {
+   "destination_id": "/m/02gj4f",
+   "name": "クズル",
+   "country": "ロシア",
+   "gps_coordinates": {
+    "latitude": 51.7150832,
+    "longitude": 94.4574804
+   },
+   "start_date": "2027-03-01",
+   "end_date": "2027-03-07",
+   "number_of_stops": 0,
+   "airline_code": "multi"
+  }
+ ]
+}

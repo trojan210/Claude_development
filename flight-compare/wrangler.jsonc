@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "flight-compare",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public", "run_worker_first": ["/api/*"] },
+  // database_id を書かないと、初回デプロイ時に D1 が自動で作られる
+  "d1_databases": [{ "binding": "DB", "database_name": "flight-compare" }],
+  // 毎日 7:07（日本時間）に見張り中の路線を調べる
+  "triggers": { "crons": ["7 22 * * *"] },
+  "vars": {
+    // 無料枠は月250回。その手前で必ず止める
+    "SEARCH_LIMIT": "230"
+  }
+  // シークレット（ダッシュボードか wrangler secret put で登録）: SERPAPI_KEY, APP_PASSCODE
+}

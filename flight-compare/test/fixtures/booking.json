@@ -1,0 +1,129 @@
+{
+ "search_metadata": {
+  "google_flights_url": "https://www.google.com/travel/flights"
+ },
+ "selected_flights": [
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "成田国際空港",
+      "id": "NRT",
+      "time": "2027-02-07 08:55"
+     },
+     "arrival_airport": {
+      "name": "スワンナプーム国際空港",
+      "id": "BKK",
+      "time": "2027-02-07 14:30"
+     },
+     "duration": 455,
+     "airplane": "Boeing 737",
+     "airline": "タイ・ベトジェット・エア",
+     "travel_class": "Economy",
+     "flight_number": "VZ 831",
+     "legroom": "74 cm"
+    }
+   ],
+   "total_duration": 455,
+   "type": "Round trip"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "スワンナプーム国際空港",
+      "id": "BKK",
+      "time": "2027-02-14 23:50"
+     },
+     "arrival_airport": {
+      "name": "成田国際空港",
+      "id": "NRT",
+      "time": "2027-02-15 07:55"
+     },
+     "duration": 365,
+     "airplane": "Boeing 737",
+     "airline": "タイ・ベトジェット・エア",
+     "travel_class": "Economy",
+     "flight_number": "VZ 830",
+     "legroom": "74 cm",
+     "overnight": true
+    }
+   ],
+   "total_duration": 365,
+   "type": "Round trip"
+  }
+ ],
+ "baggage_prices": {
+  "together": [
+   "1 free carry-on"
+  ]
+ },
+ "booking_options": [
+  {
+   "together": {
+    "book_with": "タイ・ベトジェット・エア",
+    "airline": true,
+    "marketed_as": [
+     "VZ 831",
+     "VZ 830"
+    ],
+    "price": 73141,
+    "local_prices": [
+     {
+      "currency": "THB",
+      "price": 15408
+     }
+    ],
+    "baggage_prices": [
+     "1 free carry-on"
+    ],
+    "booking_request": {
+     "url": "https://www.google.com/travel/clk/f",
+     "post_data": "u=POST"
+    }
+   }
+  },
+  {
+   "together": {
+    "book_with": "Flightnetwork",
+    "marketed_as": [
+     "VZ 831",
+     "VZ 830"
+    ],
+    "price": 71509,
+    "baggage_prices": [
+     "1 free carry-on"
+    ],
+    "booking_request": {
+     "url": "https://www.google.com/travel/clk/f",
+     "post_data": "u=POST"
+    }
+   }
+  },
+  {
+   "together": {
+    "book_with": "Gotogate",
+    "marketed_as": [
+     "VZ 831",
+     "VZ 830"
+    ],
+    "price": 71509,
+    "baggage_prices": [
+     "1 free carry-on"
+    ],
+    "booking_request": {
+     "url": "https://www.google.com/travel/clk/f",
+     "post_data": "u=POST"
+    }
+   }
+  }
+ ],
+ "price_insights": {
+  "lowest_price": 71509,
+  "price_level": "low",
+  "typical_price_range": [
+   72000,
+   120000
+  ]
+ }
+}

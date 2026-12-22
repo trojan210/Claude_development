@@ -1,0 +1,612 @@
+{
+ "search_metadata": {
+  "google_flights_url": "https://www.google.com/travel/flights"
+ },
+ "best_flights": [
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "成田国際空港",
+      "id": "NRT",
+      "time": "2027-02-07 08:55"
+     },
+     "arrival_airport": {
+      "name": "スワンナプーム国際空港",
+      "id": "BKK",
+      "time": "2027-02-07 14:30"
+     },
+     "duration": 455,
+     "airplane": "Boeing 737",
+     "airline": "タイ・ベトジェット・エア",
+     "travel_class": "Economy",
+     "flight_number": "VZ 831",
+     "legroom": "74 cm"
+    }
+   ],
+   "total_duration": 455,
+   "price": 73141,
+   "type": "Round trip",
+   "departure_token": "TOKEN"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "成田国際空港",
+      "id": "NRT",
+      "time": "2027-02-07 17:00"
+     },
+     "arrival_airport": {
+      "name": "スワンナプーム国際空港",
+      "id": "BKK",
+      "time": "2027-02-07 22:15"
+     },
+     "duration": 435,
+     "airplane": "Boeing 787",
+     "airline": "ZIPAIR Tokyo",
+     "travel_class": "Economy",
+     "flight_number": "ZG 51",
+     "legroom": "79 cm"
+    }
+   ],
+   "total_duration": 435,
+   "price": 114372,
+   "type": "Round trip",
+   "departure_token": "TOKEN"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "成田国際空港",
+      "id": "NRT",
+      "time": "2027-02-07 09:45"
+     },
+     "arrival_airport": {
+      "name": "スワンナプーム国際空港",
+      "id": "BKK",
+      "time": "2027-02-07 15:00"
+     },
+     "duration": 435,
+     "airplane": "Airbus A350",
+     "airline": "THAI",
+     "travel_class": "Economy",
+     "flight_number": "TG 641",
+     "legroom": "81 cm"
+    }
+   ],
+   "total_duration": 435,
+   "price": 149300,
+   "type": "Round trip",
+   "departure_token": "TOKEN"
+  }
+ ],
+ "other_flights": [
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "成田国際空港",
+      "id": "NRT",
+      "time": "2027-02-07 08:50"
+     },
+     "arrival_airport": {
+      "name": "香港国際空港",
+      "id": "HKG",
+      "time": "2027-02-07 13:25"
+     },
+     "duration": 335,
+     "airplane": "Airbus A330",
+     "airline": "キャセイパシフィック航空",
+     "travel_class": "Economy",
+     "flight_number": "CX 509",
+     "legroom": "81 cm"
+    },
+    {
+     "departure_airport": {
+      "name": "香港国際空港",
+      "id": "HKG",
+      "time": "2027-02-07 16:00"
+     },
+     "arrival_airport": {
+      "name": "スワンナプーム国際空港",
+      "id": "BKK",
+      "time": "2027-02-07 18:05"
+     },
+     "duration": 185,
+     "airplane": "Boeing 777",
+     "airline": "キャセイパシフィック航空",
+     "travel_class": "Economy",
+     "flight_number": "CX 701",
+     "legroom": "79 cm"
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 155,
+     "name": "香港国際空港",
+     "id": "HKG"
+    }
+   ],
+   "total_duration": 675,
+   "price": 92576,
+   "type": "Round trip",
+   "departure_token": "TOKEN"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "成田国際空港",
+      "id": "NRT",
+      "time": "2027-02-07 08:15"
+     },
+     "arrival_airport": {
+      "name": "香港国際空港",
+      "id": "HKG",
+      "time": "2027-02-07 12:40"
+     },
+     "duration": 325,
+     "airplane": "Airbus A321neo",
+     "airline": "香港エクスプレス航空",
+     "travel_class": "Economy",
+     "flight_number": "UO 857",
+     "legroom": "71 cm"
+    },
+    {
+     "departure_airport": {
+      "name": "香港国際空港",
+      "id": "HKG",
+      "time": "2027-02-07 21:40"
+     },
+     "arrival_airport": {
+      "name": "スワンナプーム国際空港",
+      "id": "BKK",
+      "time": "2027-02-07 23:40"
+     },
+     "duration": 180,
+     "airplane": "Airbus A321",
+     "airline": "香港エクスプレス航空",
+     "travel_class": "Economy",
+     "flight_number": "UO 734",
+     "legroom": "74 cm"
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 540,
+     "name": "香港国際空港",
+     "id": "HKG"
+    }
+   ],
+   "total_duration": 1045,
+   "price": 101440,
+   "type": "Round trip",
+   "departure_token": "TOKEN"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "成田国際空港",
+      "id": "NRT",
+      "time": "2027-02-07 11:45"
+     },
+     "arrival_airport": {
+      "name": "スワンナプーム国際空港",
+      "id": "BKK",
+      "time": "2027-02-07 17:05"
+     },
+     "duration": 440,
+     "airplane": "Airbus A350",
+     "airline": "THAI",
+     "travel_class": "Economy",
+     "flight_number": "TG 643",
+     "ticket_also_sold_by": [
+      "ANA"
+     ],
+     "legroom": "81 cm"
+    }
+   ],
+   "total_duration": 440,
+   "price": 149300,
+   "type": "Round trip",
+   "departure_token": "TOKEN"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "成田国際空港",
+      "id": "NRT",
+      "time": "2027-02-07 17:30"
+     },
+     "arrival_airport": {
+      "name": "スワンナプーム国際空港",
+      "id": "BKK",
+      "time": "2027-02-07 22:30"
+     },
+     "duration": 420,
+     "airplane": "Boeing 777",
+     "airline": "THAI",
+     "travel_class": "Economy",
+     "flight_number": "TG 677",
+     "ticket_also_sold_by": [
+      "ANA"
+     ],
+     "legroom": "81 cm"
+    }
+   ],
+   "total_duration": 420,
+   "price": 149300,
+   "type": "Round trip",
+   "departure_token": "TOKEN"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "成田国際空港",
+      "id": "NRT",
+      "time": "2027-02-07 18:15"
+     },
+     "arrival_airport": {
+      "name": "スワンナプーム国際空港",
+      "id": "BKK",
+      "time": "2027-02-07 23:35"
+     },
+     "duration": 440,
+     "airplane": "Boeing 787",
+     "airline": "JAL",
+     "travel_class": "Economy",
+     "flight_number": "JL 707",
+     "legroom": "79 cm"
+    }
+   ],
+   "total_duration": 440,
+   "price": 161640,
+   "type": "Round trip",
+   "departure_token": "TOKEN"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "成田国際空港",
+      "id": "NRT",
+      "time": "2027-02-07 18:30"
+     },
+     "arrival_airport": {
+      "name": "スワンナプーム国際空港",
+      "id": "BKK",
+      "time": "2027-02-07 23:55"
+     },
+     "duration": 445,
+     "airplane": "Boeing 737",
+     "airline": "タイ・ベトジェット・エア",
+     "travel_class": "Economy",
+     "flight_number": "VZ 833",
+     "legroom": "74 cm",
+     "often_delayed_by_over_30_min": true
+    }
+   ],
+   "total_duration": 445,
+   "price": 170225,
+   "type": "Round trip",
+   "departure_token": "TOKEN"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "成田国際空港",
+      "id": "NRT",
+      "time": "2027-02-07 17:30"
+     },
+     "arrival_airport": {
+      "name": "スワンナプーム国際空港",
+      "id": "BKK",
+      "time": "2027-02-07 22:50"
+     },
+     "duration": 440,
+     "airplane": "Boeing 787",
+     "airline": "ANA",
+     "travel_class": "Economy",
+     "flight_number": "NH 807",
+     "legroom": "79 cm",
+     "plane_and_crew_by": "Air Japan"
+    }
+   ],
+   "total_duration": 440,
+   "price": 171100,
+   "type": "Round trip",
+   "departure_token": "TOKEN"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "成田国際空港",
+      "id": "NRT",
+      "time": "2027-02-07 18:55"
+     },
+     "arrival_airport": {
+      "name": "スワンナプーム国際空港",
+      "id": "BKK",
+      "time": "2027-02-08 00:20"
+     },
+     "duration": 445,
+     "airplane": "Boeing 787",
+     "airline": "ANA",
+     "travel_class": "Economy",
+     "flight_number": "NH 805",
+     "legroom": "86 cm",
+     "plane_and_crew_by": "Air Japan"
+    }
+   ],
+   "total_duration": 445,
+   "price": 171100,
+   "type": "Round trip",
+   "departure_token": "TOKEN"
+  }
+ ],
+ "price_insights": {
+  "lowest_price": 73141,
+  "price_level": "typical",
+  "typical_price_range": [
+   55000,
+   92000
+  ],
+  "price_history": [
+   [
+    1792681200,
+    93481
+   ],
+   [
+    1792767600,
+    90718
+   ],
+   [
+    1792854000,
+    90718
+   ],
+   [
+    1792940400,
+    90657
+   ],
+   [
+    1793026800,
+    90847
+   ],
+   [
+    1793113200,
+    91005
+   ],
+   [
+    1793199600,
+    94720
+   ],
+   [
+    1793286000,
+    94585
+   ],
+   [
+    1793372400,
+    94548
+   ],
+   [
+    1793458800,
+    94737
+   ],
+   [
+    1793545200,
+    94669
+   ],
+   [
+    1793631600,
+    94771
+   ],
+   [
+    1793718000,
+    95510
+   ],
+   [
+    1793804400,
+    95866
+   ],
+   [
+    1793890800,
+    99088
+   ],
+   [
+    1793977200,
+    102025
+   ],
+   [
+    1794063600,
+    102160
+   ],
+   [
+    1794150000,
+    102070
+   ],
+   [
+    1794236400,
+    102591
+   ],
+   [
+    1794322800,
+    102574
+   ],
+   [
+    1794409200,
+    102630
+   ],
+   [
+    1794495600,
+    102383
+   ],
+   [
+    1794582000,
+    102332
+   ],
+   [
+    1794668400,
+    102501
+   ],
+   [
+    1794754800,
+    102217
+   ],
+   [
+    1794841200,
+    82607
+   ],
+   [
+    1794927600,
+    86306
+   ],
+   [
+    1795014000,
+    90974
+   ],
+   [
+    1795100400,
+    90897
+   ],
+   [
+    1795186800,
+    90689
+   ],
+   [
+    1795273200,
+    90835
+   ],
+   [
+    1795359600,
+    90814
+   ],
+   [
+    1795446000,
+    90853
+   ],
+   [
+    1795532400,
+    87758
+   ],
+   [
+    1795618800,
+    87758
+   ],
+   [
+    1795705200,
+    87758
+   ],
+   [
+    1795791600,
+    87758
+   ],
+   [
+    1795878000,
+    85793
+   ],
+   [
+    1795964400,
+    81793
+   ],
+   [
+    1796050800,
+    81738
+   ],
+   [
+    1796137200,
+    86517
+   ],
+   [
+    1796223600,
+    81738
+   ],
+   [
+    1796310000,
+    85738
+   ],
+   [
+    1796396400,
+    85738
+   ],
+   [
+    1796482800,
+    85738
+   ],
+   [
+    1796569200,
+    90738
+   ],
+   [
+    1796655600,
+    90738
+   ],
+   [
+    1796742000,
+    81738
+   ],
+   [
+    1796828400,
+    86933
+   ],
+   [
+    1796914800,
+    90933
+   ],
+   [
+    1797001200,
+    95933
+   ],
+   [
+    1797087600,
+    95933
+   ],
+   [
+    1797174000,
+    95933
+   ],
+   [
+    1797260400,
+    67636
+   ],
+   [
+    1797346800,
+    67620
+   ],
+   [
+    1797433200,
+    67554
+   ],
+   [
+    1797519600,
+    69310
+   ],
+   [
+    1797606000,
+    69417
+   ],
+   [
+    1797692400,
+    69483
+   ],
+   [
+    1797778800,
+    69419
+   ],
+   [
+    1797865200,
+    69483
+   ],
+   [
+    1797951600,
+    73141
+   ]
+  ]
+ }
+}
