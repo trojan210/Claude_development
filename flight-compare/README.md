@@ -36,3 +36,7 @@
 ## 手元で動かす
 
 `.dev.vars` に `SERPAPI_KEY=...` と `APP_PASSCODE=...` を書き、`npm install` のあと `npm run dev`。テストは `npm test`（検索枠は使わない）。
+
+## 見本（アーティファクト）
+
+`node scripts/preview.mjs` で `preview/dist/` に見本を作る。画面のコードは `public/` と同じで、運賃だけ保存した応答（`preview/data.json`）を返す。見た目の調整は `public/` を直してから作り直す。

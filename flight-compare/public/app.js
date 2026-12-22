@@ -40,7 +40,7 @@ const ICONS = {
   search: ['<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/>', '<circle cx="10.5" cy="10.5" r="6" stroke-width="3"/><path d="M15.5 15.5 20.5 20.5" stroke-width="3.4"/>'],
   explore: ['<path d="M12 21s7-6 7-11.5a7 7 0 0 0-14 0C5 15 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/>', '<path fill="currentColor" fill-rule="evenodd" d="M12 21s7-6 7-11.5a7 7 0 0 0-14 0C5 15 12 21 12 21zM12 7a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5z"/>'],
   watch: ['<path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 21h4"/>', '<path fill="currentColor" d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 21h4"/>'],
-  settings: ['<path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.8"/><circle cx="8" cy="17" r="2.8"/>', '<path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle fill="currentColor" cx="16" cy="7" r="2.8"/><circle fill="currentColor" cx="8" cy="17" r="2.8"/>'],
+  config: ['<path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.8"/><circle cx="8" cy="17" r="2.8"/>', '<path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle fill="currentColor" cx="16" cy="7" r="2.8"/><circle fill="currentColor" cx="8" cy="17" r="2.8"/>'],
   back: ['<path d="M15 4l-8 8 8 8"/>'],
   next: ['<path d="M9 4l8 8-8 8"/>'],
   close: ['<path d="M5 5l14 14M19 5 5 19"/>'],
@@ -147,6 +147,11 @@ for (const t of ['touchend', 'touchcancel']) sheet.addEventListener(t, () => {
   recede(1, true);
 });
 
+const ask = (title, text, action, done) =>
+  openSheet(title, h('p', { class: 'note' }, text), h('div', { class: 'btns' },
+    h('button', { class: 'sub bad', onclick: () => { buzz(); closeSheet(); done(); } }, action),
+    h('button', { class: 'sub', onclick: () => closeSheet() }, 'キャンセル')));
+
 const loading = (text) => h('div', { class: 'loading', role: 'status', 'aria-label': text },
   svg('svg', { viewBox: '0 0 24 24', class: 'spin' }, ...Array.from({ length: 8 }, (_, i) =>
     svg('rect', { x: 11, y: 1.5, width: 2, height: 6, rx: 1, fill: 'currentColor', opacity: 0.2 + i * 0.11, transform: `rotate(${i * 45} 12 12)` }))));
@@ -196,7 +201,9 @@ const load = (key, fallback) => {
     return fallback;
   }
 };
-const save = (key, v) => localStorage.setItem(key, JSON.stringify(v));
+const save = (key, v) => {
+  try { localStorage.setItem(key, JSON.stringify(v)); } catch {} // 保存できない環境でも操作は続けられる
+};
 
 const form = load('form', {
   dep: 'NRT,HND', arr: 'BKK,DMK', round: true, out: addDays(todayJst(), 45), ret: addDays(todayJst(), 52),
@@ -250,7 +257,7 @@ function showLogin() {
 }
 
 // ---- タブ ----
-const TABS = [['search', '便'], ['explore', '行き先'], ['watch', '見張り'], ['settings', '設定']];
+const TABS = [['search', '便'], ['explore', '行き先'], ['watch', '見張り'], ['config', '設定']];
 function drawTabs() {
   $('tabs').hidden = false;
   $('tabs').replaceChildren(
@@ -262,9 +269,9 @@ function drawTabs() {
 function go(id) {
   tab = id;
   run++;
-  history.replaceState(null, '', `#${id}`);
+  try { history.replaceState(null, '', `#${id}`); } catch {}
   drawTabs();
-  ({ search: drawSearch, explore: drawExplore, watch: drawWatch, settings: drawSettings })[id]();
+  ({ search: drawSearch, explore: drawExplore, watch: drawWatch, config: drawSettings })[id]();
   scrollTo(0, 0);
 }
 async function refreshState() {
@@ -684,11 +691,10 @@ function watchCard(w) {
     h('p', { class: 'note' }, w.ended ? '終了' : `${w.every === 1 ? '毎日' : w.every === 7 ? '週に1回' : `${w.every}日ごとに`}確認${w.checked ? `、前回 ${ago(w.checked)}` : ''}`),
     h('div', { class: 'duo' },
       !w.ended && h('button', { class: 'sub', onclick: () => { const { ret, ...q } = w.query; setForm({ ...q, round: Boolean(ret), ...(ret && { ret }) }); go('search'); search(); } }, '便を見る'),
-      h('button', { class: 'sub bad', onclick: async () => {
-        if (!confirm(`「${w.label}」の見張りと価格の記録を削除しますか？`)) return;
+      h('button', { class: 'sub bad', onclick: () => ask('見張りを削除', `${w.label}の価格の記録も消えます`, '削除', async () => {
         try { await api(`/watches/${w.id}`, null, 'DELETE'); toast('削除しました'); } catch (e) { toast(e.message); }
         await refreshState(); drawWatch();
-      } }, '削除')));
+      }) }, '削除')));
 }
 const keyBytes = (s) => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0));
 async function pushPanel() {
@@ -696,7 +702,7 @@ async function pushPanel() {
   if (!('PushManager' in window) || !('serviceWorker' in navigator)) {
     return box(h('p', { class: 'note' }, '共有ボタンから「ホーム画面に追加」し、そのアイコンから開くと使えます'));
   }
-  const reg = await navigator.serviceWorker.getRegistration();
+  const reg = await navigator.serviceWorker.getRegistration().catch(() => null);
   const sub = await reg?.pushManager.getSubscription();
   if (sub && Notification.permission === 'granted') {
     return box(h('p', { class: 'note' }, 'この端末で受け取り中'), h('button', { class: 'sub', style: 'margin-top:12px', onclick: async () => {
@@ -718,7 +724,7 @@ async function pushPanel() {
 // ---- 設定 ----
 async function drawSettings() {
   await refreshState();
-  if (tab !== 'settings') return;
+  if (tab !== 'config') return;
   const u = state.usage;
   const codes = Object.keys(fees);
   main.replaceChildren(
